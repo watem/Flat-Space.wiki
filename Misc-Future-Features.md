@@ -1,0 +1,37 @@
+# Nation
+## colonies
+### Buildings
+* Terraforming Installations
+### Terraforming
+## Technologies
+# Systems
+## bodies
+### Stars
+* Trinary Systems
+### Black Holes
+good luck escaping
+### Comets
+* highly eccentric orbits
+* reasonable resources with more accessibility
+# Planar Space
+## Mechanics
+* Planar Wind
+# Ship Building
+* ship morale
+## Core Components
+* Hangars
+* Cargo loaders
+* Recreation module
+* Terraforming modules
+* Tractor beams
+## Sensors
+* Additional Sensor types
+* thermal
+## Weapons
+* additional energy weapon types
+* kinetic missiles
+* guns + railguns
+## Shields
+* regenerating shields to prevent damage
+## Other
+* 
