@@ -4,7 +4,7 @@
 ## colonies
 * governors
 * populations
-### Buildings
+### [Buildings](https://github.com/watem/Flat-Space/wiki/Buildings)
 * mines
 * factories
 * maintenance facilities
@@ -67,3 +67,6 @@ resources to gather
 ## Engines
 * Regular Engines
 * Planar Drives
+#Ships
+## Fleets
+* you can control multiple ships at the same time in a fleet
