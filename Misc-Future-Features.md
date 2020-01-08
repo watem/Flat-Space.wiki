@@ -35,3 +35,6 @@ good luck escaping
 * regenerating shields to prevent damage
 ## Other
 * 
+# Ships
+## Fleets
+* create subfleet trees for ease of use
