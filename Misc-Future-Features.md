@@ -38,3 +38,4 @@ good luck escaping
 # Ships
 ## Fleets
 * create subfleet trees for ease of use
+* create Squadrons to split up fleets in planar space allowing for faster travel
