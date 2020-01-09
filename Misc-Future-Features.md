@@ -20,6 +20,8 @@ good luck escaping
 * Planar Wind
 # Ship Building
 * ship morale
+* similarity requirements to refit
+* shipyards tooled to ship models
 ## Core Components
 * Hangars
 * Cargo loaders
