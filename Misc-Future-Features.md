@@ -1,5 +1,6 @@
 # Nation
 ## colonies
+* orbital colonies
 ### Buildings
 * Terraforming Installations
 ### Terraforming
