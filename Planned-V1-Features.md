@@ -67,6 +67,6 @@ resources to gather
 ## Engines
 * Regular Engines
 * Planar Drives
-#Ships
+# Ships
 ## Fleets
 * you can control multiple ships at the same time in a fleet
