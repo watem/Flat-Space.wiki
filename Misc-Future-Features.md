@@ -1,6 +1,7 @@
 # Nation
 ## colonies
-* orbital colonies
+* orbital colonies<br>
+-- define landing
 ### Buildings
 * Terraforming Installations
 ### Terraforming
