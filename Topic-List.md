@@ -1,5 +1,6 @@
 * [weapons](https://github.com/watem/Flat-Space/wiki/weapons)
 * [Buildings](https://github.com/watem/Flat-Space/wiki/Buildings)
+* [Ship Components](https://github.com/watem/Flat-Space/wiki/Ship-components)
 
 
 ***
