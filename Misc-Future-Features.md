@@ -35,6 +35,7 @@ good luck escaping
 * additional energy weapon types
 * kinetic missiles
 * guns + railguns
+* multi-stage missiles
 ## Shields
 * regenerating shields to prevent damage
 ## Other
