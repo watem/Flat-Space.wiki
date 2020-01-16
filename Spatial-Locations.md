@@ -1,3 +1,3 @@
-System coordinates are the coordinates used by ships, orbital bases, and comets. They are stored in Cartesian form, with (0,0) being the centre of the system. (possibly look into curved space coordinates)
-The locations of bodies in regular space are locally stored in polar coordinates relative to their parent, with the getter returning the location in system coordinates. The 0 degree mark is the +ve X axis, with CCW as the positive direction with CW being the negative direction.
-Planar coordinates are coordinates used by ships and portals in planar space.
+* System coordinates are the coordinates used by ships, orbital bases, and comets. They are stored in Cartesian form, with (0,0) being the centre of the system. (possibly look into curved space coordinates)
+* The locations of bodies in regular space are locally stored in polar coordinates relative to their parent, with the getter returning the location in system coordinates. The 0 degree mark is the +ve X axis, with CCW as the positive direction with CW being the negative direction.
+* Planar coordinates are coordinates used by ships and portals in planar space.
