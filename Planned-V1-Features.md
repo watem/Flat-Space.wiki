@@ -37,7 +37,7 @@ resources to gather
 
 
 
-# Planar Space
+# [Planar Space](https://github.com/watem/Flat-Space/wiki/Planar-Space)
 ## Mechanics
 * speed inversely proportional to mass
 * special drive required to roll in planar space
