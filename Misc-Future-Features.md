@@ -44,3 +44,13 @@ good luck escaping
 ## Fleets
 * create subfleet trees for ease of use
 * create Squadrons to split up fleets in planar space allowing for faster travel
+
+
+# starting systems
+### minimum viable product
+Sol system
+Proxima Centauri (minus the alpha centauri pair)
+### binaries mechanics
+Alpha Centauri (A,B, and Proxima)
+### orbital colonies
+Abriel System
