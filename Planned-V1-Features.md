@@ -16,7 +16,7 @@
 ## Technologies
 # Systems
 ## Mechanics
-* orbital mechanics
+* [orbital mechanics](https://github.com/watem/Flat-Space/wiki/Orbital-Mechanics)
 * landing
 ## bodies
 a few designed systems(ex. solar system) + generated systems.<br>
@@ -37,7 +37,7 @@ resources to gather
 
 
 
-# Planar Space
+# [Planar Space](https://github.com/watem/Flat-Space/wiki/Planar-Space)
 ## Mechanics
 * speed inversely proportional to mass
 * special drive required to roll in planar space
