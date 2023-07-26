@@ -15,6 +15,9 @@ good luck escaping
 ### Comets
 * highly eccentric orbits
 * reasonable resources with more accessibility
+### Trans-Neptunian-like objects
+* Distant planets and dwarves with eccentric and inclined orbits, possibly intersecting the plane of another planet's orbit
+  * In real life, these planets only exist because of their inclination meaning that they never actually pass close to the planet whose orbit they intersect. Will see how this can be handled in a 2d game...
 # Planar Space
 ## Mechanics
 * Planar Wind
