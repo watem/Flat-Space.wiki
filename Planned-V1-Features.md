@@ -18,8 +18,8 @@
 ## Mechanics
 * [orbital mechanics](https://github.com/watem/Flat-Space/wiki/Orbital-Mechanics)
 * landing
-## bodies
-a few designed systems(ex. solar system) + generated systems.<br>
+## Bodies
+a few designed systems(ex. solar system) + [Generated Systems](https://github.com/watem/Flat-Space/wiki/System-Generation).<br>
 resources to gather
 
 ### Stars
