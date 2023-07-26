@@ -9,4 +9,4 @@ System --> Primary body + sub-bodies --> determine largest effect --> sub-bodies
 
 ## Civilian Ships
 To save on processing and the tedium of countless vastly different flight paths that could be interrupted by a planet passing through the middle of, you will not need to plan flight paths for civilian ships. Instead, civilian shipping will be assigned to a route and simply calculate the required delta-v and estimated time to perform a transfer. 
-Military versions of civilian ships can be made at he cost of increased maintenance if you want them to supply your military fleet, or if you  want to take a faster route or more efficient route that makes use of gravity assists.
+Military versions of civilian ships can be made at the cost of increased maintenance if you want them to supply your military fleet, or if you want to take a faster route or more efficient route that makes use of gravity assists.
