@@ -7,7 +7,7 @@
 ### Terraforming
 ## Technologies
 # Systems
-## bodies
+## Bodies
 ### Stars
 * Trinary Systems
 ### Black Holes
@@ -15,6 +15,8 @@ good luck escaping
 ### Comets
 * highly eccentric orbits
 * reasonable resources with more accessibility
+### Gas clouds
+* low (no) mass clouds of gas functioning similar to asteroid belts, but with less overall resources but higher gas resources
 ### Trans-Neptunian-like objects
 * Distant planets and dwarves with eccentric and inclined orbits, possibly intersecting the plane of another planet's orbit
   * In real life, these planets only exist because of their inclination meaning that they never actually pass close to the planet whose orbit they intersect. Will see how this can be handled in a 2d game...
