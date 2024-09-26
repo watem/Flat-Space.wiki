@@ -1,3 +1,6 @@
+## Fast Orbital Mechanics Approximations
+Barnes-Hut algorithm
+
 ## Planets
 For simplicity's sake (and to save your CPU), most objects are initially created in a stable orbit, meaning there is no need to have to calculate the new positions at every time step. Doing it this way also reduces the inaccuracies inherent in the approximation technique. It won't take into account planetary wobble, but it's a fairly insignificant change. A future update may also allow for elliptical orbits.
 In future, there may be a new class of asteroids that specifically orbit Lagrange points and will likely use the approximations. In addition there are plans to include comets whose paths will be approximated
